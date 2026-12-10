@@ -1,11 +1,11 @@
 {
   "app_code": "MN21",
   "app_name": "AI Translator",
-  "version": "2.18.0",
+  "version": "2.18.1",
   "min_version": "2.0.0",
   "release_date": "2026-12-10",
-  "release_notes": "v2.18.0 - PRO: tự động đọc bản dịch tiếng Việt (Alt+R)",
-  "download_url": "https://github.com/minhnhatvn21/tienichmo/releases/download/v2.18.0/AITranslator_Setup_v2.18.0.exe",
+  "release_notes": "v2.18.1 - Tăng tốc dịch (OCR song song khi chậm), đọc tiếng Việt bắt đầu ngay",
+  "download_url": "https://github.com/minhnhatvn21/tienichmo/releases/download/v2.18.1/AITranslator_Setup_v2.18.1.exe",
   "changelog": [
     "Tra từ vựng thông minh với phiên âm IPA, nghĩa, phát âm TTS",
     "Chế độ Google Translate miễn phí",
@@ -14,5 +14,5 @@
     "Cải thiện nhận dạng ký tự",
     "Sửa lỗi OCR trên bản cài đặt"
   ],
-  "sha256": "afc27265d1c7688d133ef3b804823958b2de8d19457c103e1720c8b6ed75703b"
+  "sha256": "da8bb47e69aefdc18a498b4cc9879a4da27ef901a8e42142fbe8eccee12bb5c8"
 }
