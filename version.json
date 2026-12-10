@@ -1,8 +1,18 @@
 {
-  "download_url": "https://github.com/minhnhatvn21/tienichmo/releases/download/v2.17.0/AITranslator_Setup_v2.17.0.exe",
-  "changelog": "v2.17.0: Tăng cường bảo mật bản quyền (khoá ký Ed25519, luật Firestore mới); kiểm tra SHA256 khi tải bản cập nhật; sửa lỗi kẹt 'Đang kiểm tra' ở tab Cập nhật.",
+  "app_code": "MN21",
+  "app_name": "AI Translator",
+  "version": "2.18.0",
   "min_version": "2.0.0",
-  "version": "2.17.0",
-  "sha256": "25a9f3aacacd17debb5bd6dee19e5e1ee51ab63978cb56ed18958d47df27c3c9",
-  "release_date": "2026-12-10"
+  "release_date": "2026-12-10",
+  "release_notes": "v2.18.0 - PRO: tự động đọc bản dịch tiếng Việt (Alt+R)",
+  "download_url": "https://github.com/minhnhatvn21/tienichmo/releases/download/v2.18.0/AITranslator_Setup_v2.18.0.exe",
+  "changelog": [
+    "Tra từ vựng thông minh với phiên âm IPA, nghĩa, phát âm TTS",
+    "Chế độ Google Translate miễn phí",
+    "Gemini Vision OCR chính xác cao",
+    "Khởi động cùng Windows",
+    "Cải thiện nhận dạng ký tự",
+    "Sửa lỗi OCR trên bản cài đặt"
+  ],
+  "sha256": "afc27265d1c7688d133ef3b804823958b2de8d19457c103e1720c8b6ed75703b"
 }
