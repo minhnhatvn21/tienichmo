@@ -1,11 +1,11 @@
 {
   "app_code": "MN21",
   "app_name": "AI Translator",
-  "version": "2.21.0",
+  "version": "2.21.1",
   "min_version": "2.0.0",
   "release_date": "2026-12-11",
-  "release_notes": "Bản quyền PRO theo năm (nhắc gia hạn, tự nhận gia hạn) và Giới thiệu bạn bè để được cộng thêm thời gian PRO",
-  "download_url": "https://github.com/minhnhatvn21/tienichmo/releases/download/v2.21.0/AITranslator_Setup_v2.21.0.exe",
+  "release_notes": "Tab Bản Quyền: nền tối, chữ sáng và to hơn cho dễ đọc",
+  "download_url": "https://github.com/minhnhatvn21/tienichmo/releases/download/v2.21.1/AITranslator_Setup_v2.21.1.exe",
   "changelog": [
     "Tra từ vựng thông minh với phiên âm IPA, nghĩa, phát âm TTS",
     "Chế độ Google Translate miễn phí",
@@ -14,5 +14,5 @@
     "Cải thiện nhận dạng ký tự",
     "Sửa lỗi OCR trên bản cài đặt"
   ],
-  "sha256": "234b17b3dfd36bb716b1b3e75a3bed17bde2bf1efdc2a572c35d6e44c0418e48"
+  "sha256": "1762f840c768e0e2f6642e28f8145c100db2f6b43e25562593b432072ace1b0c"
 }
